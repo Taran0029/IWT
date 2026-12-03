@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>CSS Animation Effects</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f5f5f5;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            width: 75%;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1, h2 {
+            color: #D00000;
+        }
+
+        .card {
+            background: #fff0f0;
+            width: 180px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+
+            /* Transition */
+            transition: transform 0.5s;
+        }
+
+        /* Transform */
+        .card:hover {
+            transform: scale(1.2);
+        }
+
+        button {
+            background: #D00000;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+
+            /* Transition */
+            transition: background 0.5s;
+        }
+
+        button:hover {
+            background: #900000;
+        }
+
+        .circle {
+            background: #D00000;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin: 30px auto;
+
+            /* Animation */
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-80px);
+            }
+
+            to {
+                transform: translateX(80px);
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CSS Animation Effects</h1>
+
+        <h2>Transform Effect</h2>
+
+        <div class="card">
+            <h3>Hover Me!</h3>
+            <p>My size will increase.</p>
+        </div>
+
+        <h2>Transition Effect</h2>
+
+        <button>Hover Over Me</button>
+
+        <h2>Keyframe Animation</h2>
+
+        <div class="circle"></div>
+
+    </div>
+
+</body>
+</html>
