@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>CSS Pseudo Classes</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f5f5f5;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            width: 70%;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1, h2 {
+            color: #D00000;
+        }
+
+        button {
+            background: #D00000;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background: #900000;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        input:focus {
+            border: 2px solid #D00000;
+            outline: none;
+        }
+
+        /* Pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: #D00000;
+        }
+
+        p::after {
+            content: " ✓";
+            color: green;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CSS Pseudo Classes and Elements</h1>
+
+        <h2>Welcome Students</h2>
+
+        <p>Learn HTML and CSS.</p>
+
+        <p>Practice Web Development.</p>
+
+        <h2>Hover Effect</h2>
+
+        <button>Hover Over Me</button>
+
+        <br><br>
+
+        <a href="#">Visit Our Website</a>
+
+        <br><br>
+
+        <input type="text" placeholder="Enter Your Name">
+
+    </div>
+
+</body>
+</html>

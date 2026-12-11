@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Daily News Portal</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #D00000;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #D00000;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .news {
+            background: white;
+            padding: 20px;
+            flex: 1 1 250px;
+            border-radius: 10px;
+        }
+
+        .news h2 {
+            color: #D00000;
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            header {
+                font-size: 14px;
+            }
+        }
+
+        /* Tablet Screen */
+        @media (min-width: 601px) and (max-width: 900px) {
+            .news {
+                flex: 1 1 40%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Your Daily News Portal</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Technology</a>
+        <a href="#">Education</a>
+        <a href="#">Sports</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>New technology is changing the world every day.</p>
+        </div>
+
+        <div class="news">
+            <h2>Education News</h2>
+            <p>Students are exploring new learning opportunities.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>Latest updates from the world of sports.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
